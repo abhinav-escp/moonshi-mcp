@@ -6,11 +6,17 @@ Official MCP server and portable agent skill for [Moonshi](https://moonshi.ink),
 
 Let your coding or research agent (Claude Code, Cursor, Codex, Windsurf, OpenClaw, Antigravity) gather real facts from your repo, git log, metrics, or notes (or pass `research: true` for live web and X/Reddit/LinkedIn lookup), then hand the writing to Moonshi through MCP.
 
-## Option 1: Hosted Remote MCP (No Install Required)
+## Option 1: Hosted Remote MCP with 1-Click OAuth 2.1 (Recommended)
 
-Moonshi hosts a stateless Streamable HTTP MCP server at `https://app.moonshi.ink/mcp`. Discovery (`initialize`, `tools/list`, `prompts/list`, `moonshi_formats`) works without an API key.
+Moonshi hosts a stateless Streamable HTTP MCP server at `https://app.moonshi.ink/mcp` supporting OAuth 2.1 PKCE (`S256`) and Dynamic Client Registration (RFC 7591 / RFC 8414 / RFC 9728).
 
-**Claude Code:**
+**Claude Code (1-click browser sign-in, no manual API key):**
+```bash
+claude mcp add --transport http moonshi https://app.moonshi.ink/mcp
+```
+Then run `/mcp` inside Claude Code, pick `moonshi`, and choose **Authenticate**. Your browser opens `https://app.moonshi.ink/oauth/authorize` to approve once; each connected client appears as a revocable key under **Settings > API**.
+
+**Claude Code with static API key (for CI or headless setups):**
 ```bash
 claude mcp add --transport http moonshi https://app.moonshi.ink/mcp \
   --header "Authorization: Bearer $MOONSHI_API_KEY"
@@ -99,6 +105,10 @@ You can browse Moonshi's MCP tools, check its registry score, and test it online
 ## Links
 
 - Website: https://moonshi.ink
+- Benchmarks & AI-Habit Audit: https://moonshi.ink/benchmarks/
+- 6 Unedited Comparisons: https://moonshi.ink/comparisons/
+- Moonshi vs Claude & Claude Code: https://moonshi.ink/comparisons/moonshi-vs-claude/
+- Writing & Engineering Guides: https://moonshi.ink/writing/
 - Glama MCP Listing: https://glama.ai/mcp/servers/abhinav-escp/moonshi-mcp
 - Official MCP Registry: https://registry.modelcontextprotocol.io/v0.1/servers?search=moonshi
 - npm Package: https://www.npmjs.com/package/moonshi-mcp
