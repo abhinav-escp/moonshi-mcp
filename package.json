@@ -1,5 +1,6 @@
 {
   "name": "moonshi-mcp",
+  "mcpName": "ink.moonshi/moonshi",
   "version": "1.1.0",
   "description": "MCP server and agent skill for Moonshi, a writing model built to write posts, emails, replies and blogs without AI slop.",
   "license": "MIT",
