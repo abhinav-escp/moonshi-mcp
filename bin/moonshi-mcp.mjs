@@ -110,7 +110,7 @@ const LOCAL_TOOLS = [
         research: {
           type: 'boolean',
           description:
-            'When true, runs live web + X/Reddit/LinkedIn research before drafting and returns verified sources in structuredContent. Deducted from your Moonshi balance (~$0.015 per call; default false).',
+            'When true, runs live web + X/Reddit/LinkedIn research before drafting and returns verified sources in structuredContent. Deducted from your Moonshi balance based on actual usage (default false).',
         },
       },
       required: ['prompt'],

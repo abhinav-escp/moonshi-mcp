@@ -67,7 +67,7 @@ curl -fsSL https://moonshi.ink/skill.md -o ~/.claude/skills/moonshi/SKILL.md
 
 | Tool | Cost | What it does |
 |---|---|---|
-| `moonshi_write` | Pay as you go (`$1 / $3` per 1M in / out tokens; `research: true` adds ~$0.015 from Moonshi balance) | Draft a LinkedIn post, X post or thread, cold email, work email, Slack message, Show HN, Reddit post, comment, or blog post from real facts and notes. Pass `research: true` for live web + X/Reddit/LinkedIn research with verified sources. |
+| `moonshi_write` | Pay as you go (`$1 / $3` per 1M in / out tokens; `research: true` metered by actual research usage) | Draft a LinkedIn post, X post or thread, cold email, work email, Slack message, Show HN, Reddit post, comment, or blog post from real facts and notes. Pass `research: true` for live web + X/Reddit/LinkedIn research with verified sources. |
 | `moonshi_rewrite` | Pay as you go (`$1 / $3` per 1M in / out tokens) | Tighten, de-slop, change tone, or pivot format on an existing draft while preserving facts, names, numbers, and links. |
 | `moonshi_voice` | Free | Read (`action="get"`) or update (`action="set"`) your My Voice bio and up to 3 writing samples across Web App, API, and MCP. |
 | `moonshi_balance` | Free | Check your remaining Moonshi credit balance, token pricing, and Research Mode status. |
@@ -90,7 +90,7 @@ MCP clients like Claude Code and Cursor automatically expose 5 prompts:
 
 ## Pricing
 
-Pay as you go, with no subscription: **$1.00 / 1M input tokens** and **$3.00 / 1M output tokens**. Optional `research: true` deducts live search + research tokens (~$0.015 per researched turn) directly from your Moonshi balance.
+Pay as you go, with no subscription: **$1.00 / 1M input tokens** and **$3.00 / 1M output tokens**. Optional `research: true` is metered directly from your Moonshi balance based on actual research API usage.
 
 ## Try Online & Inspect on Glama
 

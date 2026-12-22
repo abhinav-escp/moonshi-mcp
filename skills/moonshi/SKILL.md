@@ -61,4 +61,4 @@ Cursor, Windsurf, Codex, or Antigravity (`mcp.json`):
 ```
 
 Docs: https://moonshi.ink/docs/guides/mcp/
-Pricing: $1.00 / 1M input tokens, $3.00 / 1M output tokens (pay as you go, no subscription; optional `research: true` adds ~$0.015 from your Moonshi balance).
+Pricing: $1.00 / 1M input tokens, $3.00 / 1M output tokens (pay as you go, no subscription; optional `research: true` is metered from your Moonshi balance based on actual research API usage).
