@@ -1,0 +1,42 @@
+{
+  "name": "moonshi-mcp",
+  "version": "1.1.0",
+  "description": "MCP server and agent skill for Moonshi, a writing model built to write posts, emails, replies and blogs without AI slop.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "moonshi-mcp": "bin/moonshi-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "moonshi",
+    "writing",
+    "anti-ai-slop",
+    "claude-code",
+    "cursor",
+    "agent-skill"
+  ],
+  "homepage": "https://moonshi.ink/docs/guides/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abhinav-escp/moonshi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abhinav-escp/moonshi-mcp/issues"
+  }
+}

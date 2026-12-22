@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "ink.moonshi/moonshi",
+  "description": "Writing model MCP server for LinkedIn and X posts, cold and work emails, Slack updates, Show HN, Reddit and blog posts without AI slop.",
+  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/abhinav-escp/moonshi-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "moonshi-mcp",
+      "version": "1.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environment_variables": [
+        {
+          "name": "MOONSHI_API_KEY",
+          "description": "Moonshi API key (msk_...) from https://app.moonshi.ink/settings/api",
+          "is_required": true,
+          "is_secret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.moonshi.ink/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer msk_... API key from https://app.moonshi.ink/settings/api",
+          "is_required": true,
+          "is_secret": true
+        }
+      ]
+    }
+  ]
+}
