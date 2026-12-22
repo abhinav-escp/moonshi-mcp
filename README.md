@@ -2,6 +2,8 @@
 
 Official MCP server and portable agent skill for [Moonshi](https://moonshi.ink), a writing model built for posts, comments, replies, emails, and blogs without AI slop.
 
+[![Moonshi MCP server](https://glama.ai/mcp/servers/abhinav-escp/moonshi-mcp/badges/card.svg)](https://glama.ai/mcp/servers/abhinav-escp/moonshi-mcp)
+
 Let your coding or research agent (Claude Code, Cursor, Codex, Windsurf, OpenClaw, Antigravity) gather real facts from your repo, git log, metrics, or notes (or pass `research: true` for live web and X/Reddit/LinkedIn lookup), then hand the writing to Moonshi through MCP.
 
 ## Option 1: Hosted Remote MCP (No Install Required)
@@ -90,9 +92,16 @@ MCP clients like Claude Code and Cursor automatically expose 5 prompts:
 
 Pay as you go, with no subscription: **$1.00 / 1M input tokens** and **$3.00 / 1M output tokens**. Optional `research: true` deducts live search + research tokens (~$0.015 per researched turn) directly from your Moonshi balance.
 
+## Try Online & Inspect on Glama
+
+You can browse Moonshi's MCP tools, check its registry score, and test it online using the [MCP Inspector](https://glama.ai/mcp/inspector) on the [Moonshi Glama MCP Server listing](https://glama.ai/mcp/servers/abhinav-escp/moonshi-mcp).
+
 ## Links
 
 - Website: https://moonshi.ink
+- Glama MCP Listing: https://glama.ai/mcp/servers/abhinav-escp/moonshi-mcp
+- Official MCP Registry: https://registry.modelcontextprotocol.io/v0.1/servers?search=moonshi
+- npm Package: https://www.npmjs.com/package/moonshi-mcp
 - MCP Guide: https://moonshi.ink/docs/guides/mcp/
 - OpenAPI Spec: https://moonshi.ink/openapi.json
 - LLMs.txt: https://moonshi.ink/llms.txt
